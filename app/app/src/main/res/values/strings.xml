@@ -1,0 +1,9 @@
+<resources>
+    <!-- Keep whatever app_name or previous strings you already have here -->
+    <string name="app_name">smtv369infinity</string>
+
+    <!-- Add these 3 new lines for the transaction page -->
+    <string name="smtv_checkout">SMTV Checkout</string>
+    <string name="secure_upi_transaction">Secure UPI Transaction</string>
+    <string name="pay_via_paytm_upi">Pay via Paytm / UPI</string>
+</resources>

@@ -1,0 +1,1 @@
+CREATE TABLE IF NOT EXISTS telemetry_events (echo     id UUID PRIMARY KEY,echo     source_key VARCHAR(64) NOT NULL,echo     payload JSONB NOT NULL,echo     created_at TIMESTAMPTZ NOT NULL DEFAULT NOW()echo );echo.echo CREATE INDEX IF NOT EXISTS idx_telemetry_events_source_createdecho     ON telemetry_events (source_key, created_at DESC);
