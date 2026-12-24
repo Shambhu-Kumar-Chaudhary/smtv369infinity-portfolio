@@ -1,1 +1,1 @@
-.envecho .env.*echo *.pemecho *.keyecho *.jksecho *.keystoreecho id_rsaecho id_ed25519echo *.ppkecho *.pdfecho *.exeecho *.logecho *.dbecho *.sqliteecho target/echo node_modules/echo _pycache_/echo .gradle/echo build/
+.envecho .env.*echo *.pemecho *.keyecho *.jksecho *.keystoreecho id_rsaecho id_ed25519echo *.ppkecho *.pdfecho *.exeecho *.logecho *.dbecho *.sqliteecho *.zipecho *.rarecho *.7zecho target/echo node_modules/echo _pycache_/echo .gradle/echo build/
