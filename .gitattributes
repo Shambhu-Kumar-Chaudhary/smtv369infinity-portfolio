@@ -1,0 +1,4 @@
+docs/* linguist-documentation=true 
+migrations/* linguist-documentation=true 
+*.svg linguist-generated=true 
+*.xml linguist-detectable=false
